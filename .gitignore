@@ -1,0 +1,42 @@
+# Environment variables
+.env
+
+# Chrome profile data (contains login sessions)
+chrome_profile/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+# Timesheet Configuration
+# URL of the timesheet page
+TIMESHEET_URL=https://secure.collage.co/time_tracking
+
+# Days of the week to fill (comma-separated: Monday,Tuesday,Wednesday,Thursday,Friday,Saturday,Sunday)
+FILL_DAYS=Monday,Tuesday,Wednesday,Thursday,Friday
+
+# Time settings
+IN_TIME=9:00am
+OUT_TIME=5:00pm
+
+# Project name (must match exactly as shown in dropdown)
+PROJECT_NAME=Build
+
+# Wait time in seconds before triggering autofill (gives you time to login and select pay period)
+INITIAL_WAIT_TIME=30
